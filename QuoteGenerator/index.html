@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <body
+    class="bg-[#a4b2f8] w-full h-screen flex justify-center items-center font-Merriweather"
+  >
+    <div
+      class="quote-box bg-[#fff] w-[800px] absolute p-[40px] rounded-[10px] text-center shadow-white/70 shadow-2xl"
+    >
+      <h2
+        class="text-[32px] mb-[40px] after:w-[75px] after:h-[3px] after:rounded-[3px] after:bg-[rgb(23,124,229)] after:bottom-[-10px] after:left-1/2 after:transform after:translate-1/2 relative font-semibold"
+      >
+        Quote of the day
+      </h2>
+      <blockquote
+        id="quote"
+        class="text-[26px] min-h-[110px] font-light italic"
+      >
+        Loading...
+      </blockquote>
+      <span id="author" class="block mt-[10px] float-right relative"
+        >Loading...</span
+      >
+      <div class="w-full mt-[50px] flex justify-center">
+        <button
+          id="newBtn"
+          class="bg-[rgb(23,124,229)] text-white rounded-[20px] border-[rgb(23,124,229) border-solid] w-[150px] h-[50px] flex items-center justify-center m-[5px] cursor-pointer"
+        >
+          New Button
+        </button>
+        <button
+          id="tweetBtn"
+          class="bg-transparent text-[#333] rounded-[20px] border-[rgb(23,124,229)] border-solid border w-[150px] h-[50px] flex items-center justify-center m-[5px] cursor-pointer"
+        >
+          <img src="icon.png" alt="" class="w-[20px] mr-[10px]" /> Tweet
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
